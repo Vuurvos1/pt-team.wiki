@@ -1,1 +1,1 @@
-Welcome to the projectTechGroup wiki!
+Welcome to the project Tech Group wiki!
