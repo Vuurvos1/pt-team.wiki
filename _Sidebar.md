@@ -1,26 +1,26 @@
-# Design
+## Design
 
 [📌 Job stories](https://github.com/Vuurvos1/projectTechGroup/wiki/Job-stories) \
 [🖼 Wireframes](https://github.com/Vuurvos1/projectTechGroup/wiki/Wireframes) \
 [🎨 Design](https://github.com/Vuurvos1/projectTechGroup/wiki/Design)
 
-# Features
+## Features
 
 [🔑 Login](https://github.com/Vuurvos1/projectTechGroup/wiki/Login) \
 [💜 Liking](https://github.com/Vuurvos1/projectTechGroup/wiki/Liking) \
-[💬 Chatting](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting) \
+[💬 Chatting](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting)
 
-# Code standards
+## Code standards
 
 [👨‍💻 Code standards](https://github.com/Vuurvos1/projectTechGroup/wiki/Code-standards)
 
-# Technology
+## Technology
 
 [📂 Database](https://github.com/Vuurvos1/projectTechGroup/wiki/Database) \
 [📄 Templating](https://github.com/Vuurvos1/projectTechGroup/wiki/Templating) \
 [📦 NPM packages](https://github.com/Vuurvos1/projectTechGroup/wiki/NPM-packages)
 
-# Topics
+## Topics
 
 [🗃 Routing](https://github.com/Vuurvos1/projectTechGroup/wiki/Routing) \
 [🔐 Hashing](https://github.com/Vuurvos1/projectTechGroup/wiki/Hashing) \
