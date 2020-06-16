@@ -9,7 +9,7 @@
 [🔑 Login](https://github.com/Vuurvos1/projectTechGroup/wiki/Login) \
 [💜 Liking](https://github.com/Vuurvos1/projectTechGroup/wiki/Liking) \
 [💬 Chatting](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting) \
-[❓ After date questions](https://github.com/Vuurvos1/projectTechGroup/wiki/%E2%9D%93-After-date-questions)
+[❓ After date questions](https://github.com/Vuurvos1/projectTechGroup/wiki/After-date-questions)
 
 ## Code standards
 
