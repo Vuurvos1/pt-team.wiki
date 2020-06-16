@@ -20,7 +20,7 @@ We always end a statement with a semi-colon ;
 - Written mobile-first
 - We use CSS variables for color
 - !important is illegal
-- We don't use old display properties like float
+- We don't use old display properties like float, instead use things like flexbox and grid
 
 ## HTML code standards
 

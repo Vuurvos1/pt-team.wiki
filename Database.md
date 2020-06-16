@@ -31,7 +31,7 @@ We are using MongoDB, which is a NoSQL database with a json like datastructure
 
 #### Message object
 
-| Tables           |  Type  |                         Value |
+| Object           |  Type  |                         Value |
 | ---------------- | :----: | ----------------------------: |
 | messages.sender  | string |                     sender id |
 | messages.content | string |                       message |
