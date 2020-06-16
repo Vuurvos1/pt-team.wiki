@@ -8,7 +8,8 @@
 
 [🔑 Login](https://github.com/Vuurvos1/projectTechGroup/wiki/Login) \
 [💜 Liking](https://github.com/Vuurvos1/projectTechGroup/wiki/Liking) \
-[💬 Chatting](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting)
+[💬 Chatting](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting) \
+
 
 ## Code standards
 
