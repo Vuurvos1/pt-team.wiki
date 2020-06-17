@@ -28,4 +28,4 @@
 [🔐 Hashing](https://github.com/Vuurvos1/projectTechGroup/wiki/Hashing) \
 [🕳 Sockets](https://github.com/Vuurvos1/projectTechGroup/wiki/Sockets) \
 [🗄 Deployment](https://github.com/Vuurvos1/projectTechGroup/wiki/Deployment) \
-[🌍 External API](https://github.com/Vuurvos1/projectTechGroup/wiki/External API)
+[🌍 External API](https://github.com/Vuurvos1/projectTechGroup/wiki/External-API)
