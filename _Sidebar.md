@@ -27,5 +27,5 @@
 [👨‍👩‍👦 Database relations](https://github.com/Vuurvos1/projectTechGroup/wiki/Database-relations) \
 [🔐 Hashing](https://github.com/Vuurvos1/projectTechGroup/wiki/Hashing) \
 [🕳 Sockets](https://github.com/Vuurvos1/projectTechGroup/wiki/Sockets) \
-[🗄 Deployment](https://github.com/Vuurvos1/projectTechGroup/wiki/Deployment)
-[🌍 External API]()
+[🗄 Deployment](https://github.com/Vuurvos1/projectTechGroup/wiki/Deployment) \
+[🌍 External API](https://github.com/Vuurvos1/projectTechGroup/wiki/External API)
