@@ -1,19 +1,18 @@
 # Code standards
 
-We set up some code standards to make sure our code is written consistent and readable. You can find some more information about the standards on this page.
+We set up some code standards to make sure our code consistent and readable. You can find some more information about the code standards on this page.
 
 ## JavaScript standards
 
-To make sure our JavaScript is written consistently we use ESlint with the google style guide as a basis.
+To make sure our JavaScript is consistent, we use ESlint with the google style guide as a basis.
 
-- camel case variables
-- single quotes
-- Arrow functions when possible
-- We use indentation of 2 spaces
-- Code lines end with a semicolon ;
+- Variables are written with camel case
+- We use single quotes
+- Arrow functions are used when possible
+- We use an indentation of 2 spaces
+- Code lines end with a semi-colon ;
+- Statement end with a semi-colon ;
 - Functions open on the same line as they are written
-
-We always end a statement with a semi-colon ;
 
 ## CSS code standards
 
@@ -26,9 +25,9 @@ We always end a statement with a semi-colon ;
 
 - ID's are only used once
 - Divs are only used for styling purposes
-- Indentations is clear for readable code
+- Indentations is used for readable code
 
 ## Honorable mentions
 
-- We compress our images
+- We optimize our images for the web
 - We try to not ping the database as when possible

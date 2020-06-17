@@ -1,5 +1,7 @@
 # Routing
 
+_Sam de Kanter worked on this topic_
+
 ## Moving routes to different files for a cleaner index
 
 ```js
