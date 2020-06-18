@@ -67,10 +67,4 @@ To make the app more appealing and romantic looking we used stock images of dati
 
 <!-- Insert Style guide -->
 
-#login .container {
-background: var(--purple-blue-gradient);
-max-width: 24rem;
-margin: 0 1rem;
-padding: 1rem;
-border-radius: 0.6rem;
-}
+
