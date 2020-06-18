@@ -45,12 +45,14 @@ Non-selected radiobuttons stay purple with white text. \
 
 - The gradient container has a broder radius of 0.6rem
 
-![gradient](images/gradient.PNG) \
-`linear-gradient(` \
-`138deg,` \
-`#832ead 0%,` \
-`#4398b5 100%` \
-`)`
+![gradient](images/gradient.PNG)
+```css
+background: linear-gradient(
+    138deg,
+    #832ead 0%,
+    #4398b5 100%
+  );
+```
 
 ### Blurred dating background
 
@@ -64,7 +66,3 @@ To make the app more appealing and romantic looking we used stock images of dati
 - The text inside of the gradient container is always 1em away from the left side.
 
 ![liken layout](images/liken_layout.PNG)
-
-<!-- Insert Style guide -->
-
-
