@@ -26,7 +26,6 @@ Welcome to the project Tech Group wiki!
 - ## Topics
 
     - [🗃 Routing](https://github.com/Vuurvos1/projectTechGroup/wiki/Routing) 
-    - [👨‍👩‍👦 Database relations](https://github.com/Vuurvos1/projectTechGroup/wiki/Database-relations) 
     - [🔐 Hashing](https://github.com/Vuurvos1/projectTechGroup/wiki/Hashing) 
     - [🕳 Sockets](https://github.com/Vuurvos1/projectTechGroup/wiki/Sockets) 
     - [🗄 Deployment](https://github.com/Vuurvos1/projectTechGroup/wiki/Deployment) 

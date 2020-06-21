@@ -2,24 +2,36 @@
 
 _Sam de Kanter worked on this topic_
 
-If javascript is enabled in the browser we use socket.io to make chatting with other matches real time
+If javascript is enabled in the browser we can make use of web sockets which enables us to send and receive chat messages in real-time.
 
 ## Socket.io
 
+Socket.io is a package that enables real-time bidirectional and event-based communication. It is relatively simple in use and is fast. Socket.io consists of 2 parts, a server-side node JS part, and a client-side JavaScript library.
+
 ## Setting up socket io
 
-<!-- requires -->
+You can install socket.io using NPM by entering `npm i socket.io` in the terminal. If you want to use sessions in combination with your sockets you will also need express-socket.io-session which you can install by using `npm i express-socket.io-session`.
 
-### Servers side
-
+Inside the server file we need to require these 2 packages.
 ```js
 const socketIo = require('socket.io');
 const sharedsession = require('express-socket.io-session');
 
+// Get socket io to listen to the server
 const io = socketIo.listen(server);
+
 // Use sessions inside sockets
 io.use(sharedsession(session));
+```
 
+Because we used `socketIo.listen(server)` we now get acces to the socket.io client side code which we can require by including some code inside our html
+```html
+<script src="/socket.io/socket.io.js"></script>
+```
+
+### Servers side
+
+```js
 io.on('connection', (socket) => {
   console.log(`A new client connected: ${socket.id}`);
 
@@ -55,23 +67,11 @@ io.on('connection', (socket) => {
 });
 ```
 
-### Client side
-
-Inside the html we require
-
-```html
-<!-- This path is made accesable by socket.io -->
-<script src="/socket.io/socket.io.js"></script>
-<script src=" js/script.js"></script>
-```
-
-Inside script.js
+### Client side JavaScript
 
 ```js
 // Incomming data
 socket.on('message', (data) => {
-  console.log(data);
-
   // add incomming message to chat
   messageSection.innerHTML += `
   <div class="message messageRecieve">
@@ -80,8 +80,6 @@ socket.on('message', (data) => {
       </p>
   </div>
   `;
-
-  messageSection.scrollTop = messageSection.scrollHeight;
 });
 
 // Outgoing data
@@ -101,10 +99,15 @@ sendMsg.addEventListener('click', (e) => {
     </div>
     `;
 
-  messageSection.scrollTop = messageSection.scrollHeight;
-
   // emit data to all users in the same room exepct you
   socket.emit('message', data);
   msg.value = '';
 });
 ```
+
+
+
+## Sources 
+Socket.io. (n.d.). Socket.IO — Chat. Retrieved June 20, 2020, from https://socket.io/get-started/chat/
+
+Wikipedia contributors. (2020, April 18). Socket.IO. Wikipedia. https://en.wikipedia.org/wiki/Socket.IO
