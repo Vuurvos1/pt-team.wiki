@@ -15,7 +15,6 @@
 ## View profile
 
 ![Web 1920 – my profile](https://user-images.githubusercontent.com/63976685/84697145-f1113200-af4d-11ea-9b77-984b3a268250.png)
-z
 
 ## Finish account
 
