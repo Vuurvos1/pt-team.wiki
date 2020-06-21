@@ -1,7 +1,6 @@
 # Templating
 
-<!-- Why and what is ejs -->
-We chose to use EJS (Embedded JavaScript), it looks a lot like defealt html but with some extras where you can insert Javascript inside the document using `<% %>`or use dynamic data using `<%= %>`
+We chose to use EJS (Embedded JavaScript Templating), it looks a lot like vanilla HTML but with some extras where you can insert Javascript inside the document using `<% %>` or insert dynamic data using `<%= %>`
 
 ## Rendering EJS templates
 first of all we need to set EJS as our templating engine for Express 
