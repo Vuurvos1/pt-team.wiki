@@ -30,4 +30,4 @@ To make sure our JavaScript is consistent, we use ESlint with the google style g
 ## Honorable mentions
 
 - We optimize our images for the web
-- We try to not ping the database as when possible
+- We try to not ping the database when possible

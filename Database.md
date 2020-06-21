@@ -10,7 +10,7 @@ We are using MongoDB, which is a NoSQL database with a json like datastructure
 
 | Tables    |   Type   |              Value |
 | --------- | :------: | -----------------: |
-| \_id      | ObjectId |     auto increment |
+| \_id      | ObjectId |         MongoDB id |
 | name      |  string  |             Moffel |
 | mid       |  string  |                 de |
 | surname   |  string  |                Mol |
@@ -19,13 +19,14 @@ We are using MongoDB, which is a NoSQL database with a json like datastructure
 | email     |  string  |      moffle@mol.nl |
 | password  |  string  |      hashed string |
 | likes     |  array   | [userId1, userId2] |
+| megalikes |  array   | [userId1, userId2] |
 | likeIndex |   int    |                  6 |
 
 ### chats
 
 | Tables       |   Type   |                  Value |
 | ------------ | :------: | ---------------------: |
-| \_id         | ObjectId |         auto increment |
+| \_id         | ObjectId |             MongoDB id |
 | participants |  array   | ['userId1', 'userId2'] |
 | messages     |  array   | [{message}, {message}] |
 
@@ -36,11 +37,12 @@ We are using MongoDB, which is a NoSQL database with a json like datastructure
 | messages.sender  | string |                     sender id |
 | messages.content | string |                       message |
 | messages.time    |  date  | 2020-06-01T17:05:05.207+00:00 |
+| messages.media   | string |                   gif or text |
 
-## Database acces
+## Database access
 
-Each developer added there own accaunt to the database so they could login using there own login information
+Each developer created there own accaunt to acces the information inside the database with there own login information.
 
-## Nework acces
+## Nework access
 
 During development we only added our own ips to acces the database, later when deploying we whitelisted the `0.0.0.0` IP so anyone could connect to the database

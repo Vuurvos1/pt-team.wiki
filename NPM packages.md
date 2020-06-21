@@ -2,6 +2,7 @@
 
 ## NPM packages for non developer
 
+- [axios](https://www.npmjs.com/package/axios)
 - [bcrypt](https://www.npmjs.com/package/bcrypt)
 - [body-parser](https://www.npmjs.com/package/body-parser)
 - [cookie-parser](https://www.npmjs.com/package/cookie-parser)
@@ -16,4 +17,5 @@
 ## NPM packages for developers 😎
 
 - [eslint](https://www.npmjs.com/package/eslint)
+- [eslint-config-google](https://www.npmjs.com/package/eslint-config-google)
 - [nodemon](https://www.npmjs.com/package/nodemon)
