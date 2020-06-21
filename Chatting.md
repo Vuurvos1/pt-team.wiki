@@ -1,4 +1,5 @@
 # Chatting
+![Liken gif](images/gif_chat.gif)
 
 Once you have matched with a different user, you will be able to chat with them.
 
