@@ -2,7 +2,7 @@
 
 ## Which database are we using?
 
-We are using MongoDB, which is a NoSQL database with a json like datastructure
+We are using MongoDB, which is a NoSQL database with a JSON like data structure. One of the main reasons we chose MongoDB is that you can make one free database. It also is very versatile and there are a lot of ways to request specific data from inside the database. One of the downsides of MongoDB is the relation between databases though. It can be hard to find related data inside two different collections.
 
 ## Collections
 
@@ -46,3 +46,6 @@ Each developer created there own accaunt to acces the information inside the dat
 ## Nework access
 
 During development we only added our own ips to acces the database, later when deploying we whitelisted the `0.0.0.0` IP so anyone could connect to the database
+
+## Sources
+MongoDB. (n.d.). Why Use MongoDB & When to Use It? Retrieved June 20, 2020, from https://www.mongodb.com/why-use-mongodb
