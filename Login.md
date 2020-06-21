@@ -3,8 +3,7 @@
 
 ## Register
 If you don't have an account already for our app, you can register a new account.
-
-You can sign up using your
+You can sign up using your:
 - First name
 - Middle name
 - Surname
