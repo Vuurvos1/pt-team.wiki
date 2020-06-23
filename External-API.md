@@ -10,18 +10,18 @@ But first...
 ### Setup the API
 To get the API to work there is a custom url needed to get the items from their database.
 You can customize this url to your own needs. For example the search half way the url stands for the fact that you want to use a search term to find your gifs, and the number near the end of the url stands for how much gifs you want to get back after submitting your entered the search value. In our case 1 would be enough but we wanted to make sure the users do not get the same gif every time they type the same value. So the gifs will be randomized by picking one of the first five top results. I will explain a litte more about how we did this in the next part.
-```
+```js
 const url = `https://api.giphy.com/v1/gifs/search?api_key=${process.env.GIPHY_APIKEY}&limit=5&q=${str}`;
 ```
 This link includes a peronal key that you can get by loggin in to Giphy and request the key. 
 Once this is done you can add the key to the .env file and add it with bodyparser to your url.
-```
+```js
 GIPHY_APIKEY = your personal key
 ```
 
 ### Calling to the database
 After the API is setup you can make your http request to the API database. We did this like the following by using an npm package Axios that makes it a lot easier to do this http request:
-```
+```js
 const response = await axios.get(url);
 ```
 ### Using value to search
@@ -34,7 +34,7 @@ To visualize first: \
 When the gif checkbox is checked I want the text in the message box to be the value to search with in the the API.
 
 First check if there is a value inserted in the input.  
-```
+```js
           if (req.body.message.trim()) {        // checks for value
       const databaseData = {                    // creates a object that can be submitted to the database
         sender: id,
@@ -45,7 +45,7 @@ First check if there is a value inserted in the input.
 ```
 
 Next we check if the gif checkbox is checked.
-```
+```js
       if (req.body.sendGif) {//checks sendGif checkbox is checked
         const url = `https://api.giphy.com/v1/gifs/search?api_key=${process.env.GIPHY_APIKEY}&limit=5&q=${req.body.message}`; //get the url ready to use
 
@@ -64,7 +64,7 @@ Next we check if the gif checkbox is checked.
 
 Now we have got the data we want to send to the user it is time to add this gif message to the database.  
 
-```
+```js
       await db
           .get()
           .collection('chats')
