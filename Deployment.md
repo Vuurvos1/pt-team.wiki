@@ -109,3 +109,4 @@ Holland, B. (2019, 5 augustus). Here’s how you can actually use Node environme
 
 MDN contributors. (2020, 28 april). Express Tutorial Part 7: Deploying to production. Geraadpleegd op 23 juni 2020, van https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/deployment
 
+J. (2017, 4 juni). IaaS, PaaS, SaaS and Cloud Deployment Models – Example Use Cases. Geraadpleegd op 23 juni 2020, van https://www.joe0.com/2017/06/04/iaas-paas-saas-and-cloud-deployment-models-example-use-cases/
