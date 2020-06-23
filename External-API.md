@@ -31,7 +31,7 @@ Now we know how to connect we are ready to write some code, next we need some lo
 
 To visualize first: \
 ![don't send gif](images/gif_off.PNG)
-![send gif](images/gif_on.PNG)
+![send gif](images/gif_on.PNG)  
 When the gif checkbox is checked I want the text in the message box to be the value to search with in the the API.
 
 First check if there is a value inserted in the input.  
