@@ -45,7 +45,7 @@ We are using MongoDB, which is a NoSQL database with a JSON like data structure.
 | ------------ | :------: | ---------------------: |
 | \_id         | ObjectId |             MongoDB id |
 | questionO    |  boolean |          true or false |
-| questionT    |  intiger |                 number |
+| questionT    |  integer |                 number |
 | questionTh   |  string  |                   text |
 | questionF    |  boolean |          true or false |
 
