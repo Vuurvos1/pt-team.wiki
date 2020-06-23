@@ -3,13 +3,13 @@ _Simon Planje worked on this topic_
 
 Chatting with other people you do not know can be quite difficult, that is why we wanted to add a fun feature to the chatting app. Sending gifs is one of the most used ways of online communication besides chatting with regular text messages. This added feature could make it a little bit more approachable for users to start a smalltalk.
 
-So we introduced the API Giphy. This is a platfom with a tremendous amout of gifs stored in a database. The API gives the option to use a value inserted by the user as searschterm to find gifs in their database. This is exactly what we needed to upgrade our chatting.
+So we introduced the API Giphy. This is a platfom with a tremendous amout of gifs stored in a database. The API gives the option to use a value inserted by the user as searchterm to find gifs in their database. This is exactly what we needed to upgrade our chatting.
 
 But first...
 
 ### Setup the API
 To get the API to work there is a custom url needed to get the items from their database.
-You can customize this url to your own needs. For example the searsch half way the url stands for the fact that you want to use a search term to find your gifs, and the number near the end of the url stands for how much gifs you want to get back after submitting your entered the search value. In our case 1 would be enough but we wanted to make sure the users do not get the same gif every time they type the same value. So the gifs will be randomized by picking one of the first five top results. I will explain a litte more about how we did this in the next part.
+You can customize this url to your own needs. For example the search half way the url stands for the fact that you want to use a search term to find your gifs, and the number near the end of the url stands for how much gifs you want to get back after submitting your entered the search value. In our case 1 would be enough but we wanted to make sure the users do not get the same gif every time they type the same value. So the gifs will be randomized by picking one of the first five top results. I will explain a litte more about how we did this in the next part.
 ```
 const url = `https://api.giphy.com/v1/gifs/search?api_key=${process.env.GIPHY_APIKEY}&limit=5&q=${str}`;
 ```
@@ -35,8 +35,8 @@ When the gif checkbox is checked I want the text in the message box to be the va
 
 First check if there is a value inserted in the input.  
 ```
-          if (req.body.message.trim()) { // checks for value
-      const databaseData = {             // creates a object that can be submitted to the database
+          if (req.body.message.trim()) {        // checks for value
+      const databaseData = {                    // creates a object that can be submitted to the database
         sender: id,
         content: req.body.message.trim(),
         time: new Date(),
@@ -44,9 +44,9 @@ First check if there is a value inserted in the input.
       };
 ```
 
-Next we check if the gif checkbox is checked.  
+Next we check if the gif checkbox is checked.
 ```
-      if (req.body.sendGif) { //checks sendGif checkbox is checked
+      if (req.body.sendGif) {//checks sendGif checkbox is checked
         const url = `https://api.giphy.com/v1/gifs/search?api_key=${process.env.GIPHY_APIKEY}&limit=5&q=${req.body.message}`; //get the url ready to use
 
         const response = await axios.get(url);                                 // get API data ready to search for gif
@@ -60,6 +60,20 @@ Next we check if the gif checkbox is checked.
             'https://media.giphy.com/media/H7wajFPnZGdRWaQeu0/giphy.gif';
         }
       }
+```
+
+Now we have got the data we want to send to the user it is time to add this gif message to the database.  
+
+```
+      await db
+          .get()
+          .collection('chats')
+          .updateOne(
+              {$push: {messages: databaseData}},        //push the data object we just created to the database
+          );
+
+      console.log(`send to: ${req.session.chatroom}`);
+    }
 ```
 
 #### Sources 
