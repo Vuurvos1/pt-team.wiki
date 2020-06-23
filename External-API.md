@@ -14,13 +14,14 @@ You can customize this url to your own needs. For example the search half way th
 const url = `https://api.giphy.com/v1/gifs/search?api_key=${process.env.GIPHY_APIKEY}&limit=5&q=${str}`;
 ```
 This link includes a peronal key that you can get by loggin in to Giphy and request the key. 
-Once this is done you can add the key to the .env file and add it with bodyparser to your url.
+Once this is done you can add the key to the `.env` file and add it with the dotenv documentation to your url.
 ```js
 GIPHY_APIKEY = your personal key
 ```
 
 ### Calling to the database
-After the API is setup you can make your http request to the API database. We did this like the following by using an npm package Axios that makes it a lot easier to do this http request:
+After the API is setup you can make your HTTP request to the Giphy API. We will be using the npm package Axios because this makes creating HTTP requests a lot more easy than doing this with vanilla Node JS:
+
 ```js
 const response = await axios.get(url);
 ```
