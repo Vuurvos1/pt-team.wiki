@@ -11,11 +11,11 @@ You did it, You logged in to your account! Now the fun begins. You are able to s
 
 It works the same for megaliking, only than the liked users get added to the megalikes array instead of the likes array in the database.  
 
-When the other user likes you back his account will be displayed on the chat page. More about this feature [here](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting).  
+When the other user likes you back, his account will be displayed on the chat page. More about this feature [here](https://github.com/Vuurvos1/projectTechGroup/wiki/Chatting).  
 
 ![load in chat](images/load_users.PNG)  
 
-To see the more in depth researsch about this liking feature consider taking a visit at this [repository wiki](https://github.com/SimonPlanje/DatingApp/wiki).  
+To see the more in depth research about this liking feature consider taking a visit at this [repository wiki](https://github.com/SimonPlanje/DatingApp/wiki).  
  
 ### Sources
 display age from birthdate: \
