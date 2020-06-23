@@ -44,10 +44,10 @@ We are using MongoDB, which is a NoSQL database with a JSON like data structure.
 | Tables       |   Type   |                  Value |
 | ------------ | :------: | ---------------------: |
 | \_id         | ObjectId |             MongoDB id |
-| questionO    |  radio   |              yes or no |
-| questionT    |  value   |                 number |
+| questionO    |  boolean |              yes or no |
+| questionT    |  intiger |                 number |
 | questionTh   |  string  |                   text |
-| questionF    |  radio   |              yes or no |
+| questionF    |  boolean |              yes or no |
 
 
 ## Database access
