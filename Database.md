@@ -39,6 +39,17 @@ We are using MongoDB, which is a NoSQL database with a JSON like data structure.
 | messages.time    |  date  | 2020-06-01T17:05:05.207+00:00 |
 | messages.media   | string |                   gif or text |
 
+## Questions
+
+| Tables       |   Type   |                  Value |
+| ------------ | :------: | ---------------------: |
+| \_id         | ObjectId |             MongoDB id |
+| questionO    |  radio   |              yes or no |
+| questionT    |  value   |                 number |
+| questionTh   |  string  |                   text |
+| questionF    |  radio   |              yes or no |
+
+
 ## Database access
 
 Each developer created there own accaunt to acces the information inside the database with there own login information.
