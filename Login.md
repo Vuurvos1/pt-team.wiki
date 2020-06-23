@@ -18,5 +18,5 @@ After you submit the registration form there are some server-side checks if the 
 ## Login
 Login can simply be done by entering the email associated with your account and your password.
 
-## Login out
+## Loggin out
 There is also the ability to log out of your account and if you are done with the app delete your profile and all data associated with it, it will be gone forever 💀
