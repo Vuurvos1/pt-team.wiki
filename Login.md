@@ -2,7 +2,7 @@
 ![Liken gif](images/gif_login.gif)
 
 ## Register
-If you don't have an account already for our app, you can register a new account.
+If you do not have an account already for our app, you can register a new account.
 You can sign up using your:
 - First name
 - Middle name
