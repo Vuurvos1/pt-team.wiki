@@ -39,7 +39,7 @@ We are using MongoDB, which is a NoSQL database with a JSON like data structure.
 | messages.time    |  date  | 2020-06-01T17:05:05.207+00:00 |
 | messages.media   | string |                   gif or text |
 
-## Questions
+### Questions
 
 | Tables       |   Type   |                  Value |
 | ------------ | :------: | ---------------------: |
