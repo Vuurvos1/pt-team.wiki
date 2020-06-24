@@ -8,9 +8,9 @@ Hashing our passwords will protect them from attacks from inside because are pas
 
 ## A few of the hashing packages out there
 
-[Crypto-js](https://www.npmjs.com/package/crypto-js)
-[package-hash](https://www.npmjs.com/package/package-hash)
-[bcrypt](https://www.npmjs.com/package/bcrypt)
+- [Crypto-js](https://www.npmjs.com/package/crypto-js)
+- [package-hash](https://www.npmjs.com/package/package-hash)
+- [bcrypt](https://www.npmjs.com/package/bcrypt)
 
 Although Crypto-js has way more downloads than bcrypt it also has a lot more issues, fewer contributors, and hasn't been updated as recently as bcrypt. Which makes me think that bcrypt is the safer option in this case.
 
@@ -63,3 +63,9 @@ if (match) {
 ```
 
 To compare our hashed password with a non hashed password we can use the `bcrypt.compare` function which takes two arguments, a non hashed password and a hashed password, and will then return a boolean if the passwords match.
+
+## Sources
+
+A good npm module for hashing and salting user login/passwd? (2015, December 10). Stack Overflow. https://stackoverflow.com/questions/34200604/a-good-npm-module-for-hashing-and-salting-user-login-passwd
+
+Wikipedia contributors. (2020, June 13). Bcrypt. Retrieved 14 June 2020, from https://en.wikipedia.org/wiki/Bcrypt
