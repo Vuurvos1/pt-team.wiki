@@ -9,7 +9,7 @@ Hashing our passwords will protect them from attacks from inside because are pas
 ## A few of the hashing packages out there
 
 - [Crypto-js](https://www.npmjs.com/package/crypto-js)
-- [package-hash](https://www.npmjs.com/package/package-hash)
+- [bcryptjs](https://www.npmjs.com/package/bcryptjs)
 - [bcrypt](https://www.npmjs.com/package/bcrypt)
 
 Although Crypto-js has way more downloads than bcrypt it also has a lot more issues, fewer contributors, and hasn't been updated as recently as bcrypt. Which makes me think that bcrypt is the safer option in this case.
