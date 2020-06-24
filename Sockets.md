@@ -2,7 +2,24 @@
 
 _Sam de Kanter worked on this topic_
 
-If javascript is enabled in the browser we can make use of web sockets which enables us to send and receive chat messages in real-time.
+If javascript is enabled in the browser we can make use of WebSockets which enables us to send and receive chat messages in real-time.
+
+## What are WebSockets?
+
+WebSockets is a communication protocol for web browsers that allows for full-duplex communication (communication in both directions). WebSocket is standardized and supported most modern browsers.
+
+## Which package to use?
+
+While you technically could use WebSockets inside NodeJS without any package to help you. It is nicer to have some library handle all the socket logic for you so you can focus on getting the job done.
+
+A few of the possible WebSocket candidates:
+[ws](https://www.npmjs.com/package/ws)
+[Socket.io](https://www.npmjs.com/package/socket.io)
+[sockjs](https://www.npmjs.com/package/sockjs-client)
+
+I ended up choosing for socket.io because I looked into the package before, it looks reasonably well maintained, has great overall browser support and I found a lot of resources on how to use and troubleshoot Socket.io
+
+WS also looked like a very promising choice to use as a package to hangle WebSockets and it has a lot more installs than socket.io but it looked harder in use. I will probably play around a bit with this package for a later day but not this project.
 
 ## Socket.io
 
@@ -13,6 +30,7 @@ Socket.io is a package that enables real-time bidirectional and event-based comm
 You can install socket.io using NPM by entering `npm i socket.io` in the terminal. If you want to use sessions in combination with your sockets you will also need express-socket.io-session which you can install by using `npm i express-socket.io-session`.
 
 Inside the server file we need to require these 2 packages.
+
 ```js
 const socketIo = require('socket.io');
 const sharedsession = require('express-socket.io-session');
@@ -25,6 +43,7 @@ io.use(sharedsession(session));
 ```
 
 Because we used `socketIo.listen(server)` we now get acces to the socket.io client side code which we can require by including some code inside our html
+
 ```html
 <script src="/socket.io/socket.io.js"></script>
 ```
@@ -105,9 +124,14 @@ sendMsg.addEventListener('click', (e) => {
 });
 ```
 
+## Sources
 
+Jonathan Saring. (2018, July 3). 8 Node.js Web Socket Libraries for 2019. Bits and Pieces. https://blog.bitsrc.io/8-node-js-web-socket-libraries-for-2018-818e7e5b67cf
 
-## Sources 
+MDN. (2020, March 1). The WebSocket API (WebSockets). MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
+
 Socket.io. (n.d.). Socket.IO — Chat. Retrieved June 20, 2020, from https://socket.io/get-started/chat/
 
 Wikipedia contributors. (2020, April 18). Socket.IO. Wikipedia. https://en.wikipedia.org/wiki/Socket.IO
+
+Wikipedia contributors. (2020, June 18). WebSocket. Wikipedia. https://en.wikipedia.org/wiki/WebSocket
